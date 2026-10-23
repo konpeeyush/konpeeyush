@@ -13,8 +13,7 @@ I write up what I build at [konpeeyush.me](https://konpeeyush.me).
 
 **Recent writing**
 
-<!-- BLOG-POST-LIST:START -->
-- [A talking mascot in one Rive file](https://konpeeyush.me/post/freddy-rive)
+<!-- BLOG-POST-LIST:START -->- [A talking mascot in one Rive file](https://konpeeyush.me/post/freddy-rive)
 - [Paper avatars on one canvas](https://konpeeyush.me/post/agent-creator)
 - [An AI agent in one script tag](https://konpeeyush.me/post/freddy-widget)
 <!-- BLOG-POST-LIST:END -->

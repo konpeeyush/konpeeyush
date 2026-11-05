@@ -13,9 +13,9 @@ I write up what I build at [konpeeyush.me](https://konpeeyush.me).
 
 **Recent writing**
 
-<!-- BLOG-POST-LIST:START -->- [A talking mascot in one Rive file](https://konpeeyush.me/post/freddy-rive)
+<!-- BLOG-POST-LIST:START -->- [Lighting diyas with a Rive kid](https://konpeeyush.me/post/lighting-diyas)
+- [A talking mascot in one Rive file](https://konpeeyush.me/post/freddy-rive)
 - [Paper avatars on one canvas](https://konpeeyush.me/post/agent-creator)
-- [An AI agent in one script tag](https://konpeeyush.me/post/freddy-widget)
 <!-- BLOG-POST-LIST:END -->
 
 [Website](https://konpeeyush.me) · [X](https://x.com/konpeeyush) · [LinkedIn](https://www.linkedin.com/in/konpeeyush/) · piyushksingh2589@gmail.com
